@@ -4,6 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Shubham Chauhan, AI/ML Engineer building machine learning, Generative AI, and full-stack applications." />
   <title>Shubham Chauhan — AI/ML Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,7 +40,7 @@
         <span>Resume</span>
         <i class="fa-solid fa-arrow-down"></i>
       </a>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
+      <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -98,9 +100,9 @@
         <a href="#contact" class="btn-ghost">Let's Connect</a>
       </div>
       <div class="hero-stats reveal-up" data-delay="500">
-        <div class="stat"><span class="stat-num" data-count="8">0</span><span class="stat-label">Projects</span></div>
+        <div class="stat"><span class="stat-num" data-count="9">0</span><span class="stat-label">Projects</span></div>
         <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-num" data-count="6">0</span><span class="stat-label">Certificates</span>
+        <div class="stat"><span class="stat-num" data-count="7">0</span><span class="stat-label">Certificates</span>
         </div>
         <div class="stat-divider"></div>
         <div class="stat"><span class="stat-num" data-count="7.43" data-decimals="2">0</span><span
@@ -207,6 +209,7 @@
             <span class="skill-tag">HTML5</span>
             <span class="skill-tag">CSS3</span>
             <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">TypeScript</span>
             <span class="skill-tag">Bootstrap</span>
             <span class="skill-tag">React</span>
             <span class="skill-tag">Vite</span>
@@ -241,6 +244,8 @@
             <span class="skill-tag">Bootstrap</span>
             <span class="skill-tag">FastAPI</span>
             <span class="skill-tag">Pydantic</span>
+            <span class="skill-tag">A2UI</span>
+            <span class="skill-tag">faster-whisper</span>
           </div>
           <div class="skill-bar-group">
             <div class="skill-bar-item"><span>Java Swing</span>
@@ -267,6 +272,7 @@
           <div class="skill-tags">
             <span class="skill-tag">MySQL</span>
             <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">pgvector</span>
             <span class="skill-tag">SQLAlchemy</span>
             <span class="skill-tag">Alembic</span>
             <span class="skill-tag">SQL</span>
@@ -306,6 +312,23 @@
             <span class="skill-tag">Render</span>
             <span class="skill-tag">Environment Configuration</span>
           </div>
+          <div class="skill-bar-group">
+            <div class="skill-bar-item"><span>REST APIs</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="82"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>Authentication</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="78"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>Cloud Deployment</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="70"></div>
+              </div>
+            </div>
+          </div>
         </div>
 
         <div class="skill-card reveal-up" data-delay="400">
@@ -321,6 +344,9 @@
             <span class="skill-tag">Ollama</span>
             <span class="skill-tag">Ollama Cloud</span>
             <span class="skill-tag">AI Agents</span>
+            <span class="skill-tag">Multimodal AI</span>
+            <span class="skill-tag">Image Processing</span>
+            <span class="skill-tag">Speech-to-Text</span>
             <span class="skill-tag">Tool Calling</span>
             <span class="skill-tag">Web Search Tools</span>
             <span class="skill-tag">Streaming Responses</span>
@@ -329,6 +355,23 @@
             <span class="skill-tag">Embeddings</span>
             <span class="skill-tag">Vector Search (FAISS)</span>
             <span class="skill-tag">Semantic Search</span>
+          </div>
+          <div class="skill-bar-group">
+            <div class="skill-bar-item"><span>LangChain</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>RAG &amp; Retrieval</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item"><span>Embeddings &amp; Vector Search</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-width="75"></div>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -458,11 +501,36 @@
       <div class="section-label reveal-up">04 — Projects</div>
       <h2 class="section-heading reveal-up">Featured <em>Work</em></h2>
       <p class="section-sub reveal-up">A selection of projects that demonstrate my range and depth. More on <a
-          href="https://github.com/Shubhamspc90" target="_blank">GitHub →</a></p>
+          href="https://github.com/Shubhamspc90" target="_blank" rel="noopener">GitHub →</a></p>
 
       <div class="projects-grid">
         <div class="project-card reveal-up" data-delay="0">
           <div class="project-number">01</div>
+          <div class="project-content">
+            <div class="project-meta"><span class="project-period">Nov 2026</span><span class="project-type">Multimodal
+                AI</span></div>
+            <h3>Multimodal AI Agent</h3>
+            <p>Built a full-stack AI agent for chat, document intelligence, image operations, audio transcription, and
+              persistent conversation history. Integrated LangChain with Ollama Cloud (gpt-oss:20b-cloud) for
+              context-aware streaming responses, and A2UI for interactive interfaces and forms inside chat. Added
+              semantic long-term memory with Sentence Transformers embeddings and PostgreSQL pgvector, plus document
+              processing and faster-whisper transcription. Secured user-specific conversations with JWT and Argon2,
+              persisted data through SQLAlchemy, and deployed on Render.</p>
+            <div class="project-tech">
+              <span>React</span><span>TypeScript</span><span>FastAPI</span><span>Python</span><span>LangChain</span>
+              <span>Ollama Cloud</span><span>A2UI</span><span>PostgreSQL</span><span>pgvector</span>
+              <span>Sentence Transformers</span><span>faster-whisper</span><span>SQLAlchemy</span>
+              <span>JWT</span><span>Argon2</span><span>Render</span>
+            </div>
+            <div class="project-links"><a href="https://github.com/Shubhamspc90" target="_blank" rel="noopener"><i
+                  class="fa-brands fa-github"></i> GitHub Profile</a></div>
+          </div>
+          <div class="project-visual">
+            <div class="pv-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          </div>
+        </div>
+        <div class="project-card reveal-up" data-delay="100">
+          <div class="project-number">02</div>
           <div class="project-content">
             <div class="project-meta"><span class="project-period">Oct 2026</span><span class="project-type">AI
                 Research</span></div>
@@ -485,8 +553,8 @@
             <div class="pv-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
           </div>
         </div>
-        <div class="project-card reveal-up" data-delay="100">
-          <div class="project-number">02</div>
+        <div class="project-card reveal-up" data-delay="200">
+          <div class="project-number">03</div>
           <div class="project-content">
             <div class="project-meta"><span class="project-period">Sep 2026</span><span class="project-type">RAG /
                 NLP</span></div>
@@ -506,8 +574,8 @@
             <div class="pv-icon"><i class="fa-brands fa-youtube"></i></div>
           </div>
         </div>
-        <div class="project-card reveal-up" data-delay="200">
-          <div class="project-number">03</div>
+        <div class="project-card reveal-up" data-delay="300">
+          <div class="project-number">04</div>
           <div class="project-content">
             <div class="project-meta"><span class="project-period">Aug 2026</span><span class="project-type">Deep
                 Learning</span></div>
@@ -518,14 +586,14 @@
               <span>Python</span><span>TensorFlow</span><span>Keras</span><span>NLP</span><span>LSTM</span>
             </div>
             <div class="project-links"><a href="https://github.com/Shubhamspc90" target="_blank" rel="noopener"><i
-                  class="fa-brands fa-github"></i> View Code</a></div>
+                  class="fa-brands fa-github"></i> GitHub Profile</a></div>
           </div>
           <div class="project-visual">
             <div class="pv-icon"><i class="fa-solid fa-language"></i></div>
           </div>
         </div>
-        <div class="project-card reveal-up" data-delay="300">
-          <div class="project-number">04</div>
+        <div class="project-card reveal-up" data-delay="400">
+          <div class="project-number">05</div>
           <div class="project-content">
             <div class="project-meta"><span class="project-period">Aug 2026</span><span class="project-type">Computer
                 Vision</span></div>
@@ -536,14 +604,14 @@
               <span>TensorFlow</span><span>Keras</span><span>CNN</span><span>OpenCV</span><span>NumPy</span>
             </div>
             <div class="project-links"><a href="https://github.com/Shubhamspc90" target="_blank" rel="noopener"><i
-                  class="fa-brands fa-github"></i> View Code</a></div>
+                  class="fa-brands fa-github"></i> GitHub Profile</a></div>
           </div>
           <div class="project-visual">
             <div class="pv-icon"><i class="fa-solid fa-paw"></i></div>
           </div>
         </div>
-        <div class="project-card reveal-up" data-delay="400">
-          <div class="project-number">05</div>
+        <div class="project-card reveal-up" data-delay="500">
+          <div class="project-number">06</div>
           <div class="project-content">
             <div class="project-meta"><span class="project-period">Aug 2026</span><span class="project-type">Data
                 Analysis</span></div>
@@ -554,14 +622,14 @@
               <span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span>
             </div>
             <div class="project-links"><a href="https://github.com/Shubhamspc90" target="_blank" rel="noopener"><i
-                  class="fa-brands fa-github"></i> View Code</a></div>
+                  class="fa-brands fa-github"></i> GitHub Profile</a></div>
           </div>
           <div class="project-visual">
             <div class="pv-icon"><i class="fa-solid fa-chart-line"></i></div>
           </div>
         </div>
-        <div class="project-card reveal-up" data-delay="500">
-          <div class="project-number">06</div>
+        <div class="project-card reveal-up" data-delay="600">
+          <div class="project-number">07</div>
           <div class="project-content">
             <div class="project-meta"><span class="project-period">Jul 2026</span><span class="project-type">Deep
                 Learning</span></div>
@@ -572,14 +640,14 @@
               <span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>TensorFlow</span><span>Keras</span>
             </div>
             <div class="project-links"><a href="https://github.com/Shubhamspc90" target="_blank" rel="noopener"><i
-                  class="fa-brands fa-github"></i> View Code</a></div>
+                  class="fa-brands fa-github"></i> GitHub Profile</a></div>
           </div>
           <div class="project-visual">
             <div class="pv-icon"><i class="fa-solid fa-user-minus"></i></div>
           </div>
         </div>
-        <div class="project-card reveal-up" data-delay="600">
-          <div class="project-number">07</div>
+        <div class="project-card reveal-up" data-delay="700">
+          <div class="project-number">08</div>
           <div class="project-content">
             <div class="project-meta"><span class="project-period">Jun – Jul 2026</span><span
                 class="project-type">Machine Learning</span></div>
@@ -590,15 +658,15 @@
               <span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span><span>Joblib</span>
             </div>
             <div class="project-links"><a href="https://github.com/Shubhamspc90" target="_blank" rel="noopener"><i
-                  class="fa-brands fa-github"></i> View Code</a></div>
+                  class="fa-brands fa-github"></i> GitHub Profile</a></div>
           </div>
           <div class="project-visual">
             <div class="pv-icon"><i class="fa-solid fa-sack-dollar"></i></div>
           </div>
         </div>
 
-        <div class="project-card reveal-up" data-delay="700">
-          <div class="project-number">08</div>
+        <div class="project-card reveal-up" data-delay="800">
+          <div class="project-number">09</div>
           <div class="project-content">
             <div class="project-meta">
               <span class="project-period">Jul – Nov 2025</span>
@@ -613,7 +681,7 @@
             </div>
             <div class="project-links">
               <a href="https://github.com/Shubhamspc90" target="_blank" rel="noopener"><i
-                  class="fa-brands fa-github"></i> View Code</a>
+                  class="fa-brands fa-github"></i> GitHub Profile</a>
             </div>
           </div>
           <div class="project-visual">
@@ -726,7 +794,7 @@
           <div class="timeline-content">
             <div class="tl-meta">
               <span class="tl-period">Aug 2024 — May 2026</span>
-              <span class="tl-badge current">Current</span>
+              <span class="tl-badge">Completed</span>
             </div>
             <h3>Master of Computer Application (MCA)</h3>
             <p class="tl-institution"><i class="fa-solid fa-building-columns"></i> Lovely Professional University,
@@ -836,10 +904,12 @@
       <div class="footer-logo">SC<span class="dot">.</span></div>
       <p>Designed &amp; Built by <strong>Shubham Chauhan</strong> · 2026</p>
       <div class="footer-links">
-        <a href="https://github.com/Shubhamspc90" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/shubham-chauhan-spc/" target="_blank" rel="noopener"><i
-            class="fa-brands fa-linkedin"></i></a>
-        <a href="mailto:shubham.spc90@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://github.com/Shubhamspc90" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/shubham-chauhan-spc/" target="_blank" rel="noopener"
+          aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:shubham.spc90@gmail.com" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i></a>
       </div>
       <p class="footer-quote">"If you believe, you can."</p>
     </div>
