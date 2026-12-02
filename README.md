@@ -2,6 +2,8 @@
 
 A static personal portfolio highlighting my AI/ML experience, skills, projects, education, and contact information.
 
+Visit the [live portfolio](https://shubhamspc90.github.io/my-portfolio/).
+
 ## Run locally
 
 Open `index.html` in a browser, or serve the project root with a local web server:
